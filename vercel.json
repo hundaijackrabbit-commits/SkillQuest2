@@ -1,0 +1,8 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/((?!assets/|favicon\\.png|.*\\.(js|css|png|jpg|jpeg|svg|gif|webp|ico|woff|woff2|ttf)$).*)", "destination": "/index.html" }
+  ]
+}
